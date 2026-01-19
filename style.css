@@ -1,0 +1,332 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+
+}
+.main {
+    padding-left: 50px;
+    padding-right: 50px;
+    background-image: url("back img.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 700px;
+    background-blend-mode: darken;
+    background-color: rgba(69, 65, 65,0.8);
+}
+.nav {
+    height: 120px;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.nav-logo {
+    height: 60px;
+    width: 340px;
+    margin-left: 16px;
+}
+.nav-logo-img{
+    height:60px;
+    width:120px;
+    background-image:url("Netflix logo.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+
+         }
+.sign-in {
+    width: 340px;
+    height: 60px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+.sign-in button {
+       font-size:1rem;
+       background-color:red;
+       border:none;width:80px; 
+       height:30px; 
+       border-radius:6px;
+    }
+
+.body-section1 {
+    height: 580px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.heading {
+    background-color: transparent;
+    width: 500px;
+    margin-bottom: 8px;
+    color: #ffffff;
+    text-align:center;
+}
+ .body-section1 h1 {
+    font-size: 3.5rem;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif color;
+    color: #ffffff;
+    margin-bottom:6px;
+}
+.body-section1 p {
+    text-align: center;
+    left: 25%;
+    top: 90px;
+    color: white;
+}
+  .body-section1 h3 {
+    text-align: center;
+    margin-bottom:10px;
+    color:white;
+}
+
+.info{
+    width:100%;
+    height:70px;
+    padding-top:16px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  
+}
+button {
+  width:190px;
+  height:56px; padding:2px; 
+  margin-left:4px; 
+  background-color:red;
+  color:white;
+  border-radius:6px;
+  font-size:1.2rem;
+  border:none;
+  transition: background-color 0.5s;
+}
+button:hover{
+    background-color:#000000;
+}
+.arc {
+    width: 100%;
+    height: 4px;
+    border: 2px solid #f01c1c;
+    background-color: rgb(91, 86, 86);
+    border-radius: 90%;
+    margin-bottom:8px;
+}
+.body-section2 {
+    height:auto;
+    background-color: #000000;
+    color: #ffffff;
+    width: 100%;
+  padding:0px 50px 16px 50px;
+}
+.combine {
+    width: 100%;
+    height: auto;
+    margin: 32px 0px 56px 0px;
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    overflow-x: auto;
+}
+.body-section2 ul {
+    height:500px;
+    width:100%;
+    display: flex;
+    flex-wrap:nowrap;
+    justify-content:center;
+    align-items:center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.body-section2 li {
+    display: flex;
+    flex-wrap:nowrap;
+    align-items: center;
+    justify-content: center;
+    height: 350px;
+    width: 250px;
+    padding: 5px 10px;
+    box-shadow: 0 4px 12px rgba(239, 118, 212, 0.3);
+}
+.combine span {
+    display: inline-block;
+    height: 350px;
+    width: 230px;
+    border-radius: 8px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: transform 0.3s;
+}
+    .combine span:hover {
+        transform: scale(1.08);
+    }
+
+.one {
+   
+    background-image: url("darkvibes.jpg");
+    
+}
+.two {
+    background-image: url("img.jpg");
+   
+}
+.three {
+    background-image: url("soil.jpg");
+  
+}
+.four {
+    background-image: url("cinema.jpg");
+ 
+}
+.body-section2 h3{
+    margin-top:16px;
+    font-size:1.5rem;
+}
+.body-section2 h2 {
+    margin-bottom: 20px;
+
+}
+.body-section2 p{
+    font-size:1.2rem;
+}
+.joining-reasons {
+    width:100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin:0;
+}
+
+.box {
+    height: 350px;
+    width: 240px;
+    background-color: rgb(8, 18, 73);
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 24px 16px 96px;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.5s;
+}
+.box:hover{
+    box-shadow:0px 6px 6px rgb(193, 20, 186);
+}
+
+button:hover {
+    animation: slideUp 0.4s ease-in forwards;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(0);
+       
+    }
+
+    to {
+        transform: translateY(-8px);
+        
+    }
+}
+.joining-reasons i {
+    position: relative;
+    left: 70%;
+    top: 20%;
+    font-size: 3rem;
+    color: rgba(239, 118, 212,0.8);
+}
+.question {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+    .question button {
+        display: flex;
+        padding: 16px;
+        width: 100%;
+        height: 72px;
+        font-size: 1.5rem;
+        color: white;
+        background-color: rgba(69, 65, 65,0.8);
+        border: none;
+        justify-content: space-between;
+        align-items: center;
+        margin: 4px;
+    }
+.question i {
+    font-size: 2rem;
+    color: white;
+    background-color: rgba(69, 65, 65,0.8);
+}
+.footer-section{
+    width:100%;
+    height:auto;
+
+}
+footer {
+    background-color: black;
+    height: 600px;
+    color: white;
+    padding-left: 50px;
+    padding-right: 50px;
+    background-color:black;
+    color:white;
+}
+.foot-panel1{
+    height:50px;
+    width:180px;
+    padding:10px;
+    margin-left:12px;
+}
+a{
+    color:white;
+    text-decoration:underline;
+}
+
+.foot-panel2 {
+    display: flex;
+    flex-wrap: wrap;
+    height: 200px;
+    width: 100%;
+    justify-content:center;
+    align-items: center;
+}
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+    width:80%;
+    background-color:transparent;
+    justify-content:center;
+    align-items:center;
+}
+li {
+   display:inline-block;
+   width:22%;
+    margin: 12px 0px 0px 12px;
+   
+}
+select{
+    font-size:1rem;
+    width:124px;
+    height:40px;
+    color:white;
+    background-color:black;
+    border:1px solid white;
+    padding :6px 34px 6px 16px;
+    text-align:center;
+    transition : border 0.5s;
+}
+select:hover{
+    border:2px solid red;
+}
+
